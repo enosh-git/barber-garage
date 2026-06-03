@@ -1,0 +1,187 @@
+:root {
+  --dark: #201f1f;
+  --brown: #8B4513;
+  --cream: #F5F0E8;
+  --gold: #D4A853;
+  --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+  background-color: var(--cream);
+  color: var(--dark);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", serif;
+}
+
+/* index header */
+header {
+  background-color: var(--dark);
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header img {
+  width: 100px;
+  height: auto;
+}
+
+/* index main */
+
+.indexMain {
+  text-align: center;
+  padding: 30px 15px 70px 15px;
+}
+
+.indexMain h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.indexMain .heroSectionP1 {
+  margin-bottom: 20px;
+  padding: 15px;
+  line-height: 25px;
+}
+
+.indexMain .heroSectionCTA {
+  font-weight: 600;
+  padding: 0px 2px 0px 2px;
+}
+
+.bookBtn, .findBkBtn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 35px;
+  transition: all 0.3s ease;
+}
+
+.bookBtn {
+  background-color: var(--gold);
+  color: var(--dark);
+}
+
+.bookBtn:hover {
+  background-color: var(--brown);
+  color: var(--white);
+  transition: all 0.3s ease;
+}
+
+.bookBtn:active {
+  background-color: var(--brown);
+  color: var(--white);
+}
+
+.findBkBtn {
+  background-color: transparent;
+  color: var(--dark);
+  border: 2px solid var(--dark);
+}
+
+.findBkBtn:hover {
+  background-color: var(--dark);
+  color: var(--white);
+  transition: all 0.3s ease;
+}
+
+.findBkBtn:active {
+  background-color: var(--dark);
+  color: var(--white);
+}
+
+/* index footer */
+
+.indexFooter {
+  background-color: var(--dark);
+  padding: 30px 15px 68px 15px;
+  color: var(--white);
+}
+
+.indexFooter h3 {
+  color: var(--gold);
+  margin-bottom: 5px;
+}
+
+.indexFooter p {
+  color: var(--white);
+  font-size: 14px;
+}
+
+.footerInfo {
+  padding: 5px;
+  margin-bottom: 8px;
+}
+
+.adminLink {
+  padding-top: 10px;
+  text-align: center;
+}
+
+.adminLink a {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.4);
+  text-decoration: none;
+  padding-left: 6px;
+}
+
+
+@media (min-width: 1042px) {
+
+  /* header */
+  
+  header img {
+    width: 120px;
+  }
+
+  /* main */
+
+  .indexMain {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+
+  .indexMain h2 {
+    font-size: 36px;
+  }
+
+  .bookBtn {
+      padding: 17px 40px;
+  }
+
+  .bookBtn, .findBkBtn {
+    width: auto;
+    display: inline-block;
+    padding: 15px 40px;
+    margin: 50px 5px 10px 5px;
+  }
+
+  /* footer */
+  .indexFooter {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 30px;
+    flex-wrap: wrap;
+  }
+
+  .adminLink {
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+  }
+}
