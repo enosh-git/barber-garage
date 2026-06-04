@@ -19,7 +19,7 @@
       </a>
     </header>
 
-    <main>
+    <main class="bookingMain">
       <h2>Book an Appointment</h2>
       <form action="schedule.php" method="POST">
         <div class="fullName">
@@ -32,8 +32,8 @@
           <input type="tel" id="cNum" name="cNum" required>
         </div>
 
-        <div>
-          <input type="submit" value="submit">
+        <div class="submitBtn">
+          <input type="submit" value="Submit">
         </div>
       </form>
       <a href="index.php">Back</a>

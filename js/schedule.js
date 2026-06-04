@@ -1,4 +1,10 @@
-function selectDate(date) {
+function selectDate(date, clickedBtn) {
+    document.querySelectorAll('.dateBtn').forEach(function(btn) {
+        btn.classList.remove('active');
+    });
+
+    clickedBtn.classList.add('active');
+
   document.getElementById('selectedDate').value = date;
 
   document.getElementById('timeSlots').style.display = 'block';

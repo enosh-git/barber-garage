@@ -138,6 +138,124 @@ header img {
   padding-left: 6px;
 }
 
+/* booking page */
+
+.bookingMain {
+  margin: 45px 20px 15px 20px;
+  text-align: center;
+} 
+
+.bookingMain a {
+  text-decoration: none;
+  color: var(--dark);
+}
+
+.bookingMain h2 {
+  font-size: 28px;
+  margin-bottom: 45px;
+}
+
+.fullName, .contactNum {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.fullName input, .contactNum input {
+  width: 88%;
+  padding: 12px;
+  border: 1px solid var(--brown);
+  border-radius: 5px;
+  background: var(--white);
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.submitBtn {
+  display:block;
+  align-items: center;
+  justify-content: center;
+}
+
+.submitBtn input {
+  width: 50%;
+  text-align: center;
+  margin: 20px 0px 20px 0px;
+  padding: 10px 20px 10px 20px;
+  border-radius: 5px;
+  color: var(--dark);
+  background-color: var(--gold);
+  font-family: inherit;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.submitBtn input:hover {
+  background-color: var(--brown);
+  color: var(--white);
+  transition: all 0.3s ease;
+}
+
+/* schedule page */
+.schedMain {
+  margin: 38px 10px 100px 10px;
+  text-align: center;
+}
+
+.schedMain h2 {
+  margin-bottom: 38px;
+  font-size: 30px;
+}
+
+.dateButtons{
+  margin: 30px;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 30px;
+}
+
+.dateButtons .dateBtn {
+  padding: 20px;
+  background-color: var(--gold);
+  color: var(--white);
+  border-radius: 5px;
+  border: none;
+}
+
+.dateButtons .dateBtn.active {
+  background-color: var(--brown);
+  color: var(--white);
+  border: 2px solid var(--gold);
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+#timeSlotsContainer {
+  margin: 30px;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 30px;
+}
+
+.timeBtn {
+  padding: 20px;
+  background-color: var(--gold);
+  color: var(--white);
+  border-radius: 5px;
+  border: none;
+}
+
+.dateBtn, .timeBtn {
+  cursor: pointer;
+}
+
+
+
 
 @media (min-width: 1042px) {
 
@@ -184,4 +302,50 @@ header img {
     text-align: center;
     padding-top: 20px;
   }
+
+  /* booking page */
+  .bookingMain {
+    margin: 57px 10px;
+  }
+
+  .bookingMain h2 {
+    font-size: 35px;
+    margin-bottom:57px;
+  }
+
+  label {
+    font-size: 19px;
+  }
+
+  .fullName input, .contactNum input {
+  width: 65%;
+  font-size: 14px;
+  }
+  
+  .submitBtn input {
+  width: 30%;
+  } 
+
+  /* schedule page */
+
+  .schedMain {
+    margin: 50px 40px 10px 40px;
+  }
+
+  .schedMain h2 {
+    font-size: 40px;
+  }
+
+  .dateButtons {
+    margin: 30px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 30px;
+  }
+
+  .dateButtons .dateBtn {
+    padding: 20px;
+  }
+  
 }
+

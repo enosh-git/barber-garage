@@ -29,13 +29,13 @@ for ($i = 1; $i <= 7; $i++) {
       </a>
     </header>
 
-    <main>
+    <main class="schedMain">
       <h2>Select a Date</h2>
 
       <!-- Date Buttons -->
       <div class="dateButtons">
         <?php foreach ($dates as $date): ?>
-          <button class="dateBtn" onclick="selectDate('<?= $date ?>')">
+          <button class="dateBtn" onclick="selectDate('<?= $date ?>', this)">
             <?= date('D, M d', strtotime($date)) ?>
           </button>
         <?php endforeach; ?>
