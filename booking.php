@@ -15,7 +15,7 @@
   <body>
     <header>
       <a href="index.php">
-        <img src="images/barber_garage_logo.png" alt="barber garage logo">
+        <img src="images/barber_garage_Logo.png" alt="barber garage logo">
       </a>
     </header>
 

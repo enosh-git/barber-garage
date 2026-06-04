@@ -31,11 +31,11 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
   <body>
     <header>
       <a href="../index.php">
-        <img src="../images/barber_garage_logo.png" alt="barber garage logo">
+        <img src="images/barber_garage_Logo.png" alt="barber garage logo">
       </a>
     </header>
     
-    <main>
+    <main class="adminMain">
       <h2>Admin Login</h2>
 
       <?php if (isset($error)): ?>

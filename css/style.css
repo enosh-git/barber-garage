@@ -193,6 +193,7 @@ label {
   font-family: inherit;
   border: none;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .submitBtn input:hover {
@@ -250,11 +251,303 @@ label {
   border: none;
 }
 
+.timeBtn.booked {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
 .dateBtn, .timeBtn {
   cursor: pointer;
 }
 
 
+/* confirmation page */
+.confirmMessage {
+  text-align: center;
+  padding: 5px;
+  font-size: 28px;
+}
+
+.confirmDetails {
+  text-align: center;
+  margin: 5px 45px;
+  padding: 10px 10px;
+  background-color: var(--gold);
+  border-radius: 10px;
+}
+
+.confirmDetails h3 {
+  margin-bottom: 15px;
+  color: var(--cream);
+}
+
+.confirmDetails p {
+  color: var(--white);
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.confirmMain a {
+    display: block;
+    width: 55%;
+    margin: 15px auto;
+    padding: 12px;
+    text-align: center;
+    border-radius: 5px;
+    text-decoration: none;
+    background-color: var(--brown);
+    color: var(--white);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.confirmMain a:hover {
+  background-color: transparent;
+  color: var(--dark);
+  border: 2px solid var(--dark);
+  transition: all 0.3s ease;
+}
+
+/* find booking page */
+.findBkMain {
+  margin: 50px 10px 100px 10px;
+  text-align: center;
+}
+
+.findBkMain h3 {
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.findBkMain .inputBkCode {
+  width: 80%;
+  padding: 15px;
+  border: 1px solid var(--brown);
+  border-radius: 5px;
+  background: var(--white);
+  font-family: inherit;
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.findBkMain .submitBkCode {
+  width: 50%;
+  padding: 10px;
+  border-radius: 5px;
+  background: var(--gold);
+  color: var(--white);
+  font-family: inherit;
+  border: none;
+  margin-bottom: 20px;
+  cursor:pointer;
+  transition: all 0.3s ease;
+}
+
+.findBkMain .submitBkCode:hover {
+  background-color: var(--brown);
+  color: var(--white);
+  transition: all 0.3s ease;
+}
+
+.findBkMain a {
+  text-decoration: none;
+  color: var(--dark);
+}
+
+.findBkMain .bookingResult {
+    background-color: var(--gold);
+    border-radius: 10px;
+    padding: 15px;
+    margin: 50px 25px 10px 25px;
+    color: var(--white);
+}
+
+.findBkMain .bookingResult h3 {
+  margin-bottom: 20px;
+}
+
+.findBkMain .bookingResult p {
+    padding: 5px;
+    color: var(--white);
+}
+
+.BkNF {
+    color: var(--brown);
+    font-size: 13px;
+    text-align: center;
+    padding: 20px;
+    margin-top: 5px;
+}
+
+/* admin login page */
+.adminMain {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.adminMain h2 {
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+
+.adminMain form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 60%;
+}
+
+.adminMain form input[type="text"],
+.adminMain form input[type="password"] {
+  padding: 13px;
+  border: 1px solid var(--brown);
+  border-radius: 5px;
+  background: transparent;
+  font-family: inherit;
+  width: 100%;
+}
+
+.adminMain form input[type="submit"] {
+  width: 50%;
+  align-self: center;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: var(--gold);
+  color: var(--white);
+  border-radius: 5px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.adminMain form input[type="submit"]:hover {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--dark);
+  transition: all 0.3s ease;
+}
+
+.adminMain a {
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.errorMessage {
+  color: red;
+  margin-bottom: 17px;
+}
+
+/* admin dashboard */
+.adminDbMain {
+    padding: 15px;
+}
+
+.tableWrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+.adminDb {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+}
+
+.adminDb th, .adminDb td {
+    border: 1px solid var(--dark);
+    padding: 8px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.adminDb thead {
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+/* dashboard action buttons */
+.adminDb .actionForm {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.doneBtn {
+    background-color: green;
+    color: var(--white);
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cancelBtn {
+    background-color: red;
+    color: var(--white);
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.doneBtn:hover {
+    background-color: darkgreen;
+}
+
+.cancelBtn:hover {
+    background-color: darkred;
+}
+
+.dashboardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+    margin-bottom: 10px;
+}
+
+.clearBtn {
+    background-color: var(--brown);
+    color: var(--white);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.clearBtn:hover {
+    background-color: var(--dark);
+}
+
+.deleteBtn {
+    background-color: var(--dark);
+    color: var(--white);
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.deleteBtn:hover {
+    background-color: black;
+}
 
 
 @media (min-width: 1042px) {
@@ -346,6 +639,77 @@ label {
   .dateButtons .dateBtn {
     padding: 20px;
   }
-  
+
+  /* confirmation page */
+  .confirmMessage {
+    margin: 15px;
+    font-size: 35px;
+  }
+
+  .confirmDetails {
+    margin: 15px 200px 35px 200px;
+    padding: 18px 0px;
+  }
+
+  .confirmDetails h3 {
+    font-size: 30px;
+  }
+
+  .confirmMain a {
+    width: 30%;
+  }
+
+  /* find booking page */
+  .findBkMain {
+    margin: 50px 10px 50px 10px;
+    text-align: center;
+  } 
+
+  .findBkMain h3 {
+    font-size: 45px;
+  }
+
+  .findBkMain .inputBkCode {
+    width: 60%;
+    padding: 20px;
+    margin: 30px 0px;
+  }
+
+  .findBkMain .submitBkCode {
+    width: 40%;
+    padding: 15px;
+    margin-top: 50px;
+    margin-bottom: 25px;
+  }
+
+  .findBkMain .bookingResult {
+    background-color: var(--gold);
+    border-radius: 10px;
+    padding: 15px;
+    margin: 50px 150px 10px 150px;
+    color: var(--white);
+  }
+
+  .BkNF {
+    margin-top: 25px;
+  }
+
+  /* admin login page */
+  .adminMain {
+    min-height: 68vh;
+  }
+
+  .adminMain h2 {
+    font-size: 40px;
+  }
+
+  .adminMain form {
+    width: 30%;
+  }
+
+  .adminMain form input[type="text"],
+  .adminMain form input[type="password"] {
+    padding: 15px;
+  }
 }
 

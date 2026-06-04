@@ -28,7 +28,14 @@ mysqli_query($conn, $query);
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
   <body>
-    <main>
+    <header>
+      <a href="index.php">
+        <img src="images/barber_garage_Logo.png" alt="barber garage logo">
+      </a>
+    </header>
+
+
+    <main class="confirmMain">
       <div class="confirmMessage"><h2>Successfully Booked!</h2></div>
       <div class="confirmDetails">
         <h3>Details:</h3>
